@@ -1,0 +1,19 @@
+<web-app>
+  <servlet>
+    <servlet-name>RegisterStudentServlet</servlet-name>
+    <servlet-class>RegisterStudentServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>RegisterStudentServlet</servlet-name>
+    <url-pattern>/register</url-pattern>
+  </servlet-mapping>
+
+  <servlet>
+    <servlet-name>ShowAllStudentsServlet</servlet-name>
+    <servlet-class>ShowAllStudentsServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>ShowAllStudentsServlet</servlet-name>
+    <url-pattern>/show_all</url-pattern>
+  </servlet-mapping>
+</web-app>
